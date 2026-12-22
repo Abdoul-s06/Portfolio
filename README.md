@@ -1,6 +1,6 @@
 # Abdoul Salma — Portfolio
 
-Personal portfolio for Abdoul Salma, a Computer Science student at the University of Ontario Institute of Technology. The site is a single static page: no build step and no dependencies beyond the browser.
+Personal portfolio for Abdoul Salma, a Computer Science student at Ontario Tech University. The site is a single static page: no build step and no dependencies beyond the browser.
 
 ## View it
 
@@ -17,7 +17,7 @@ Then visit `http://127.0.0.1:8000`.
 ## Sections
 
 - **Home** — introduction, resume, and headshot
-- **Projects** — QuestLog and CashFlow, with links to more work on GitHub
+- **Projects** — QuestLog, Fuvu Games, CashFlow, Canvas Combat, Student Lifestyle EDA, and Salma Denture Clinic, with links to more work on GitHub
 - **Skills & Tech** — languages, tools, libraries, and concepts
 - **Education** — degree and relevant coursework
 - **About** — short bio
@@ -26,7 +26,9 @@ Then visit `http://127.0.0.1:8000`.
 ## Projects
 
 - [QuestLog](https://github.com/SayonKiruba/QuestLog) — full-stack app for tracking and discovering video games
+- [Fuvu Games](https://fuvu-games.gina-suliman.workers.dev) — React app for discovering video games
 - [CashFlow](https://github.com/Abdoul-s06/CashFlow) — desktop app for tracking personal expenses
+- [Student Lifestyle EDA](https://github.com/Abdoul-s06/student-lifestyle-eda) — analysis of how sleep, study time, and stress relate to CGPA
 - [More projects](https://github.com/Abdoul-s06)
 
 ## Files
@@ -35,7 +37,7 @@ Then visit `http://127.0.0.1:8000`.
 | --- | --- |
 | `index.html` | Page structure and content |
 | `styles.css` | Layout and styling |
-| `script.js` | Entrance animation and in-page scrolling |
+| `script.js` | Opening animation, project list, skill details, and nav highlighting |
 | `assets/` | Headshot, project screenshots, and resume |
 
 ## Contact
